@@ -70,3 +70,5 @@
     (treesit-parser-create 'xquery)
     (xquery-ts-setup))
   )
+
+(provide 'xquery-ts-mode)

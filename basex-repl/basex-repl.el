@@ -67,3 +67,5 @@
   (list
    `(,(concat "\\_<" (regexp-opt xquery-mode-keywords) "\\_>") . font-lock-keyword-face))
   "Additional expressions to highlight in `BaseX-mode'.")
+
+(provide 'basex-repl)

@@ -113,3 +113,4 @@
                                             :host 'local)) 'basex-process-filter)
   )
 
+(provide 'basex-mode)
